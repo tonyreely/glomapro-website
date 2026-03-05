@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(open:*)",
+      "Bash(identify:*)",
+      "Bash(curl:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx:*)",
+      "Bash(npm install motion gsap @gsap/react lenis swiper)",
+      "Bash(npm install class-variance-authority clsx tailwind-merge lucide-react)",
+      "Bash(npm run build)",
+      "Bash(npm install)",
+      "Bash(sips -s formatOptions baseline /Users/antoniocastrase/Desktop/Nova/public/images/avatars/omar.jpeg)",
+      "Bash(sips -s format jpeg /Users/antoniocastrase/Desktop/Nova/public/images/avatars/omar.jpeg --out /Users/antoniocastrase/Desktop/Nova/public/images/avatars/omar_fixed.jpeg)",
+      "Bash(md5 /Users/antoniocastrase/Desktop/Nova/build/omar.jpeg /Users/antoniocastrase/Desktop/Nova/public/images/avatars/omar.jpeg)",
+      "Bash(git init)",
+      "Bash(git branch -M main)",
+      "Bash(git add -A)",
+      "Bash(git reset HEAD .netlify/)",
+      "Bash(git reset HEAD Mihai/ VIDEOS/ casestudy/ clients/ elementstouse/ novamedia/ ss/ testimoniale/ serve.js transparent.png)",
+      "Bash(git rm --cached -r .netlify/ Mihai/ VIDEOS/ casestudy/ clients/ elementstouse/ novamedia/ ss/ testimoniale/)",
+      "Bash(git rm --cached serve.js transparent.png)"
+    ]
+  }
+}

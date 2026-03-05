@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand Colors */
+  --color-primary: #0050ff;
+  --color-secondary: #0caeff;
+  --color-accent-cyan: #00deff;
+  --color-accent-fresh: #0bf6dc;
+  --color-accent-warm: #ffd9a1;
+  --color-dark: #303030;
+  --color-text: #7A7A7A;
+  --color-body: #4F4F55;
+  --color-title: #26262C;
+  --color-dark-alt: #26262C;
+  --color-dark-alt2: #2A2A30;
+  --color-blue-white: #F9FBFF;
+  --color-off-white: #F8F8F8;
+  --color-border-purple: #D7D9E9;
+
+  /* Fonts */
+  --font-heading: var(--font-manrope), sans-serif;
+  --font-body: var(--font-rubik), sans-serif;
+  --font-subtitle: var(--font-roboto), sans-serif;
+  --font-hero: var(--font-open-sans-hebrew), var(--font-manrope), sans-serif;
+}
+
+/* Custom utilities */
+@layer utilities {
+  .gradient-btn {
+    background: linear-gradient(90deg, #0050ff 0%, #0caeff 50%, #00deff 100%);
+  }
+  .gradient-btn-hover {
+    background: linear-gradient(90deg, #00deff 0%, #0caeff 50%, #0050ff 100%);
+  }
+  .gradient-gray {
+    background: linear-gradient(172deg, #F3F3F3 0%, #EBEAEA 100%);
+  }
+  .glassmorphism {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  .glassmorphism-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Base styles */
+html {
+  scroll-behavior: auto; /* Lenis handles smooth scroll */
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-body);
+  background: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 80, 255, 0.15);
+  color: var(--color-title);
+}
